@@ -25,7 +25,7 @@ class CronJobLog(models.Model):
 
     class Meta:
         indexes = [
-            models.Index(fields=["cron_name", "is_success", 'ran_at_time']),
+            models.Index(fields=["code", "is_success", 'ran_at_time']),
             models.Index(fields=['code', 'start_time', 'ran_at_time']),
             models.Index(fields=['code', 'start_time']),
         ]
